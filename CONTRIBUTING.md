@@ -15,4 +15,4 @@ python -m unittest discover -s tests -p 'test_*.py'
 
 ## Cut a release
 
-Run the checks on the release commit. Create an annotated tag with `git tag -a vX.Y.Z -m "GTM vX.Y.Z"`. Push the tag. Tag pushes also run the checks. Keep tags fixed so past installs stay reproducible.
+Run the checks on the release commit. Create an annotated tag with `git tag -a vX.Y.Z -m "GTM vX.Y.Z"`. Push the tag. Keep tags fixed so past installs stay reproducible.
